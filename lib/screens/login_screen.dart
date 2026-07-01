@@ -83,7 +83,7 @@ class _LoginScreenState extends State<LoginScreen>
                     style: theme.textTheme.bodyLarge?.copyWith(
                       color: theme.colorScheme.onSurfaceVariant,
                     ),
-                    textAlign: TextAlign.center,
+                    textAlign:  TextAlign.center,
                   ),
                 ],
               ),
