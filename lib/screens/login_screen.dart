@@ -47,7 +47,7 @@ class _LoginScreenState extends State<LoginScreen>
       setState(() => _errorMessage = e.toString());
     } finally {
       if (mounted) {
-        setState(() => _isGoogleLoading = false);
+        setState(() => _isGoogleLoading =  false);
       }
     }
   }
