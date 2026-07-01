@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paste the same Web Client ID as lib/config/google_web_client_id.dart -->
+    <!-- Firebase Console → Project settings → Your apps → Web → Web client ID -->
+    <string name="default_web_client_id" translatable="false">1057911718633-0084asf8jbq9slbuonols1kp2qgk13mo.apps.googleusercontent.com</string>
+</resources>

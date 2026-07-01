@@ -1,0 +1,22 @@
+{
+  "_comment": "Download the real google-services.json from Firebase Console and save as google-services.json (remove .example)",
+  "project_info": {
+    "project_number": "YOUR_MESSAGING_SENDER_ID",
+    "project_id": "YOUR_PROJECT_ID"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_PROJECT_NUMBER:android:YOUR_ANDROID_APP_ID",
+        "android_client_info": {
+          "package_name": "com.example.auth_firebase"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "YOUR_ANDROID_API_KEY"
+        }
+      ]
+    }
+  ]
+}
